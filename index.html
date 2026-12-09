@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تحميل تطبيق السريع نت - الأندرويد</title>
+    <style>
+        :root {
+            --primary: #0f62fe;
+            --primary-dark: #0043ce;
+            --bg: #f4f7fb;
+            --card: #ffffff;
+            --text: #161616;
+            --muted: #525252;
+            --warning-bg: #fff8e1;
+            --warning-border: #ffb300;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif; }
+        body { background: var(--bg); color: var(--text); line-height: 1.6; padding: 20px 15px; }
+        .container { max-width: 520px; margin: 0 auto; }
+        .card { background: var(--card); border-radius: 16px; padding: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); margin-bottom: 18px; }
+        .app-header { text-align: center; }
+        .app-icon { width: 88px; height: 88px; border-radius: 20px; object-fit: cover; box-shadow: 0 4px 12px rgba(0,0,0,0.12); margin-bottom: 12px; background: #e0e7ff; }
+        h1 { font-size: 1.5rem; margin-bottom: 4px; }
+        .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 18px; }
+        .btn-download {
+            display: block; width: 100%; background: var(--primary); color: #fff; text-decoration: none;
+            padding: 15px 20px; border-radius: 12px; font-weight: bold; font-size: 1.05rem;
+            text-align: center; transition: background 0.2s; box-shadow: 0 4px 12px rgba(15, 98, 254, 0.25);
+        }
+        .btn-download:hover { background: var(--primary-dark); }
+        .alt-link { display: block; text-align: center; margin-top: 12px; font-size: 0.85rem; color: var(--muted); }
+        .alt-link a { color: var(--primary); text-decoration: none; font-weight: 600; }
+        .notice {
+            background: var(--warning-bg); border-right: 4px solid var(--warning-border);
+            padding: 12px 14px; border-radius: 8px; font-size: 0.9rem; margin-bottom: 18px; color: #5d4037;
+        }
+        h2 { font-size: 1.15rem; margin-bottom: 14px; color: var(--text); }
+        .step { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px; }
+        .step-num {
+            min-width: 28px; height: 28px; border-radius: 50%; background: var(--primary); color: #fff;
+            display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.9rem; margin-top: 2px;
+        }
+        .step-text strong { display: block; margin-bottom: 2px; }
+        .step-text span { font-size: 0.9rem; color: var(--muted); }
+        .footer { text-align: center; font-size: 0.8rem; color: var(--muted); margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card app-header">
+            <img src="icon.png" alt="أيقونة السريع نت" class="app-icon">
+            <h1>تطبيق السريع نت</h1>
+            <p class="meta">الإصدار 4.0.3 &bull; أندرويد 6.0 فأحدث &bull; آمن ومفحوص</p>
+            
+            <a href="downloads/السريع نت.apk" class="btn-download" download>
+                تحميل التطبيق الآن (للأجهزة الحديثة)
+            </a>
+            <div class="alt-link">
+                هاتفك قديم ولم يعمل الملف؟ <a href="downloads/السريع نت 32-bit.apk" download>حمّل نسخة الأجهزة القديمة (32-bit)</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>طريقة التثبيت في 3 خطوات بسيطة</h2>
+            <div class="notice">
+                <strong>ملاحظة:</strong> لأن التطبيق يُحمّل مباشرة من موقعنا الرسمي وليس من متجر Play، ستظهر لك رسالة حماية تلقائية في أول مرة فقط.
+            </div>
+
+            <div class="step">
+                <div class="step-num">1</div>
+                <div class="step-text">
+                    <strong>افتح الملف بعد اكتمال التحميل</strong>
+                    <span>اضغط على إشعار اكتمال التحميل، وإذا طلب المتصفح السماح بالتثبيت من هذا المصدر اختر "السماح".</span>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-num">2</div>
+                <div class="step-text">
+                    <strong>تجاوز نافذة "تم حظر التطبيق لحماية جهازك"</strong>
+                    <span>عند ظهور رسالة Google Play Protect، اضغط على عبارة <strong>"مزيد من التفاصيل"</strong> في الأسفل.</span>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-num">3</div>
+                <div class="step-text">
+                    <strong>اضغط على "التثبيت على أي حال"</strong>
+                    <span>سيكتمل التثبيت فوراً وتظهر أيقونة السريع نت على شاشتك الرئيسية.</span>
+                </div>
+            </div>
+        </div>
+
+        <p class="footer">&copy; 2026 السريع نت - جميع الحقوق محفوظة</p>
+    </div>
+</body>
+</html>
